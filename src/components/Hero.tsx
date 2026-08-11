@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import SocialRail from "./SocialRail";
 import Image from "next/image";
 import authorPic from "../../public/profile-img.png";
+import Ripple from "./Ripple";
 
 function PortraitIllustration() {
   return (
@@ -11,35 +12,18 @@ function PortraitIllustration() {
       style={{
         width: "360px",
         height: "426px",
-        // background: "#fff",
-        // border: "1px solid var(--border)",
-        // borderRadius: "var(--radius-md)",
-        overflow: "hidden",
         position: "relative",
         flexShrink: 0,
-        transition:
-          "box-shadow 300ms ease-out, transform 300ms var(--ease-spring)",
-      }}
-      onMouseEnter={(e) => {
-        const el = e.currentTarget;
-        el.style.boxShadow = "0 16px 40px rgba(0,0,0,0.1)";
-        el.style.transform = "translateY(-4px)";
-      }}
-      onMouseLeave={(e) => {
-        const el = e.currentTarget;
-        el.style.boxShadow = "none";
-        el.style.transform = "translateY(0)";
       }}>
-      {/* Background pattern */}
-      {/* <div
-        style={{
-          position: "absolute",
-          inset: 0,
-          backgroundImage:
-            "linear-gradient(to right, rgba(0,0,0,0.025) 1px, transparent 1px), linear-gradient(to bottom, rgba(0,0,0,0.025) 1px, transparent 1px)",
-          backgroundSize: "20px 20px",
-        }}
-      /> */}
+      {/* Inspira / Magic UI Ripple Component Background */}
+      <Ripple
+        mainCircleSize={200}
+        numCircles={7}
+        spaceBetweenCircles={65}
+        mainCircleOpacity={0.24}
+        circleOpacityDowngradeRatio={0.03}
+        style={{ zIndex: 1 }}
+      />
 
       {/* Portrait */}
       <div
@@ -49,6 +33,7 @@ function PortraitIllustration() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
+          zIndex: 2,
         }}>
         <div
           className="author-image-wrapper"
@@ -289,6 +274,23 @@ export default function Hero() {
       <style>{`
         .hero-grid {
           width: 100%;
+        }
+
+        @keyframes portraitRipple {
+          0% {
+            transform: scale(0.6);
+            opacity: 0;
+          }
+          20% {
+            opacity: 0.45;
+          }
+          60% {
+            opacity: 0.15;
+          }
+          100% {
+            transform: scale(1.2);
+            opacity: 0;
+          }
         }
 
         @media (max-width: 900px) {

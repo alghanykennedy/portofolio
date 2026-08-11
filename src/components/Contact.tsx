@@ -124,8 +124,8 @@ export default function Contact() {
                   }}
                   onMouseEnter={(e) => {
                     const el = e.currentTarget;
-                    el.style.boxShadow = "0 8px 24px rgba(0,0,0,0.08)";
-                    el.style.borderColor = "#d0d0d0";
+                    el.style.boxShadow = "var(--shadow-md)";
+                    el.style.borderColor = "#c5c5c0";
                     el.style.transform = "translateY(-2px) translateX(-2px)";
                   }}
                   onMouseLeave={(e) => {

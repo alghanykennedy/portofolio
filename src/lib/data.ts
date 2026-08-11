@@ -5,6 +5,7 @@ export interface Project {
   tags: string[];
   status: string;
   year: string;
+  link: string;
 }
 
 export interface Technology {
@@ -44,24 +45,27 @@ export const projects: Project[] = [
     tags: ["React", "Vite", "TypeScript", "PostgreSQL"],
     status: "Enterprise",
     year: "2026",
+    link: "https://freight-os-seven.vercel.app/",
   },
   {
     id: "myroyal",
     name: "MyRoyal",
     description:
       "An integrated HR platform that bringing essential workflows into one system for greater efficiency and less complexity.",
-    tags: ["Flutter", "Dart", "Laravel", "PostgreSQL", "Firebase"],
+    tags: ["Flutter", "Laravel", "PostgreSQL", "Firebase"],
     status: "Production",
     year: "2024",
+    link: "https://play.google.com/store/apps/details?id=com.myroyal",
   },
   {
     id: "m-syariah",
     name: "M-Syariah",
     description:
       "A mobile banking platform that brings financial services into one seamless digital experience.",
-    tags: ["Go", "React", "PostgreSQL", "Docker", "AWS"],
+    tags: ["Flutter", "Python", "Java", "Docker", "AWS", "Firebase"],
     status: "Enterprise",
     year: "2023",
+    link: "https://apps.apple.com/id/app/m-syariah/id1530760308",
   },
 ];
 

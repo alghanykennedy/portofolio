@@ -83,7 +83,7 @@ export default function SocialRail({ variant = "desktop" }: SocialRailProps) {
                 const el = e.currentTarget;
                 el.style.color = "var(--text-primary)";
                 el.style.boxShadow = "var(--shadow-md)";
-                el.style.borderColor = "#cccccc";
+                el.style.borderColor = "#c5c5c0";
                 el.style.transform = "scale(1.06)";
               }}
               onMouseLeave={(e) => {

@@ -36,6 +36,7 @@ const marqueeRow2 = [
   { name: "AWS", icon: "aws" },
   { name: "Docker", icon: "docker" },
   { name: "Figma", icon: "figma" },
+  { name: "Firebase", icon: "firebase" },
   { name: "GitHub", icon: "github" },
   { name: "Gitlab", icon: "gitlab" },
   { name: "Jira", icon: "jira" },
@@ -54,6 +55,7 @@ export default function TechStack() {
       id="tech"
       className="section-spacing"
       style={{
+        background: "var(--bg-subtle)",
         borderBottom: "1px solid var(--border)",
         overflow: "hidden",
         position: "relative",
@@ -99,9 +101,11 @@ export default function TechStack() {
             position: "relative",
           }}>
           <div
+            className="featured-tech-row"
             style={{
               display: "flex",
               alignItems: "center",
+              justifyContent: "center",
               gap: "8px",
               position: "relative",
             }}>
@@ -110,6 +114,7 @@ export default function TechStack() {
               return (
                 <div
                   key={tech.id}
+                  className="featured-tech-item"
                   style={{
                     position: "relative",
                     transform: isHovered
@@ -167,6 +172,7 @@ export default function TechStack() {
 
                   {/* White Card */}
                   <div
+                    className="featured-tech-card"
                     style={{
                       width: "100px",
                       height: "100px",
@@ -270,13 +276,13 @@ export default function TechStack() {
           align-items: center;
           gap: 10px;
           padding: 10px 20px;
-          background: #ffffff;
-          border: 1px solid rgba(0, 0, 0, 0.08);
+          background: var(--bg-card);
+          border: 1px solid var(--border);
           border-radius: 100px;
-          box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
           font-size: 14px;
           font-weight: 600;
-          color: #111827;
+          color: var(--text-primary);
           white-space: nowrap;
           cursor: pointer;
           transition: transform 150ms ease, box-shadow 150ms ease, border-color 150ms ease;
@@ -285,8 +291,8 @@ export default function TechStack() {
 
         .tech-pill:hover {
           transform: translateY(-2px);
-          box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
-          border-color: rgba(0, 0, 0, 0.16);
+          box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+          border-color: #c5c5c0;
         }
 
         @media (max-width: 768px) {

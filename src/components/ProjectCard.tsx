@@ -2,6 +2,7 @@
 
 import { ArrowUpRight } from "lucide-react";
 import { Project } from "@/lib/data";
+import { TechIcon } from "./TechIcons";
 
 interface ProjectCardProps {
   project: Project;
@@ -70,7 +71,7 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
           overflow: "hidden",
           borderRight: index % 2 === 0 ? "1px solid var(--border)" : "none",
           borderLeft: index % 2 === 1 ? "1px solid var(--border)" : "none",
-          background: "#f5f5f5",
+          background: "var(--bg-subtle)",
           transition: "transform 250ms ease-out",
         }}
         className="project-visual">
@@ -159,19 +160,9 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
             marginBottom: "28px",
           }}>
           {project.tags.map((tag) => (
-            <span
-              key={tag}
-              style={{
-                fontSize: "11px",
-                fontWeight: 500,
-                color: "var(--text-secondary)",
-                background: "var(--bg)",
-                border: "1px solid var(--border)",
-                padding: "3px 10px",
-                borderRadius: "var(--radius-sm)",
-                letterSpacing: "0.01em",
-              }}>
-              {tag}
+            <span key={tag}>
+              <TechIcon name={tag} size={18} />
+              {/* {tag} */}
             </span>
           ))}
         </div>
@@ -179,7 +170,7 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
         {/* CTA */}
         <div>
           <a
-            href="#"
+            href={project.link}
             aria-label={`View ${project.name} project`}
             style={{
               display: "inline-flex",

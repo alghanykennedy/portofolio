@@ -82,7 +82,7 @@ export default function Projects() {
             </p>
           </div>
 
-          <a
+          {/* <a
             href={VIEW_ALL_URL}
             target="_blank"
             rel="noopener noreferrer"
@@ -116,7 +116,7 @@ export default function Projects() {
             }}>
             View all projects
             <ArrowRight size={12} strokeWidth={2} />
-          </a>
+          </a> */}
         </div>
 
         {/* Project cards — staggered entrance */}

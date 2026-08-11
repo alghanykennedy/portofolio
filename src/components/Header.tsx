@@ -2,6 +2,8 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
+import intialPic from "../../public/aka.png";
 
 const navItems = [
   { label: "Projects", href: "#projects" },
@@ -67,13 +69,13 @@ export default function Header() {
         top: 0,
         zIndex: 50,
         backgroundColor: scrolled
-          ? "rgba(250, 250, 250, 0.95)"
-          : "rgba(250, 250, 250, 1)",
-        backdropFilter: scrolled ? "blur(8px)" : "none",
+          ? "rgba(248, 248, 246, 0.90)"
+          : "rgba(248, 248, 246, 1)",
+        backdropFilter: scrolled ? "blur(10px)" : "none",
         borderBottom: "1px solid var(--border)",
         transition:
           "background-color 200ms ease-out, box-shadow 200ms ease-out",
-        boxShadow: scrolled ? "0 1px 8px rgba(0,0,0,0.05)" : "none",
+        boxShadow: scrolled ? "0 1px 8px rgba(0,0,0,0.04)" : "none",
       }}>
       <div
         className="container-main"
@@ -97,25 +99,17 @@ export default function Header() {
           <div
             aria-hidden="true"
             style={{
-              width: "28px",
-              height: "28px",
+              width: "35px",
+              height: "35px",
               borderRadius: "50%",
-              background: "linear-gradient(135deg, #1a1a1a 0%, #444 100%)",
+              background: "linear-gradient(135deg, #fff 0%, #fff 100%)",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
               flexShrink: 0,
               border: "1px solid var(--border)",
             }}>
-            {/* <span
-              style={{
-                color: "#ffffff",
-                fontSize: "10px",
-                fontWeight: 600,
-                letterSpacing: "0.02em",
-              }}>
-              AKA
-            </span> */}
+            <Image src={intialPic} alt="Initial Name" priority sizes="35px" />
           </div>
           <span
             style={{

@@ -29,7 +29,10 @@ export default function About() {
     <section
       id="about"
       className="section-spacing"
-      style={{ borderBottom: "1px solid var(--border)" }}>
+      style={{
+        background: "var(--bg-subtle)",
+        borderBottom: "1px solid var(--border)",
+      }}>
       <div className="container-main" ref={sectionRef}>
         <div
           style={{
@@ -88,7 +91,7 @@ export default function About() {
                 paddingTop: "32px",
               }}>
               {[
-                { value: "4+", label: "Years of experience" },
+                { value: "3+", label: "Years of experience" },
                 { value: "10+", label: "Projects delivered" },
                 { value: "3", label: "Stacks mastered" },
               ].map((stat) => (
