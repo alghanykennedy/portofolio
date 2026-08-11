@@ -63,7 +63,7 @@ export const projects: Project[] = [
     description:
       "A mobile banking platform that brings financial services into one seamless digital experience.",
     tags: ["Flutter", "Python", "Java", "Docker", "AWS", "Firebase"],
-    status: "Enterprise",
+    status: "Production",
     year: "2023",
     link: "https://apps.apple.com/id/app/m-syariah/id1530760308",
   },
